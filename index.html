@@ -114,12 +114,19 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-of
 const L7=[["artist","화가"],["self-portrait","자화상"],["Dutch","네덜란드의"],["famous","유명한"],["lifetime","일생, 평생"],["move","이사하다"],["model","모델"],["expensive","비싼"],["different","다른"],["bright","밝은"],["Mexican","멕시코의"],["sick","아픈"],["weak","약한"],["strong","강한"],["get well","(병이) 낫다"],["terrible","끔찍한"],["accident","사고"],["hospital","병원"],["reason","이유"],["in common","공통으로"],["touch","(마음을) 움직이다"],["heart","마음, 심장"],["anyone","누구, 누구나"],["paint","그리다"]];
 const L8=[["grade","학년"],["meaning","의미, 뜻"],["agree","동의하다"],["on the way home","집에 가는 길에"],["pick up","줍다"],["idea","생각, 아이디어"],["classmate","반 친구"],["borrow","빌리다"],["real","진짜의"],["too late","너무 늦은"],["letter","편지"],["send","보내다"],["graduate","졸업하다"],["forget","잊다"],["receive","받다"],["package","소포"],["dictionary","사전"],["believe","믿다"],["congratulations","축하해"],["side","편"],["beginning","처음, 시작"],["role","역할"],["understand","이해하다"],["whole","전체의"],["country","나라"]];
 const PAST=[["be (am, is)","was","~이다, 있다",1,["is","were","beed"]],["be (are)","were","~이다, 있다",1,["are","was","beed"]],["paint","painted","그리다"],["move","moved","이사하다"],["want","wanted","원하다"],["think","thought","생각하다",1],["start","started","시작하다"],["become","became","~이 되다",1],["stay","stayed","머무르다"],["say","said","말하다",1],["ask","asked","묻다"],["answer","answered","대답하다"],["agree","agreed","동의하다"],["see","saw","보다",1],["pick","picked","줍다"],["have","had","가지다",1],["tell","told","말하다, 알려 주다",1],["call","called","부르다"],["take","took","가져가다, 꺼내다",1],["write","wrote","쓰다",1],["use","used","사용하다"],["pass","passed","(시간이) 지나다"],["graduate","graduated","졸업하다"],["forget","forgot","잊다",1],["turn","turned","(나이가) ~이 되다"],["receive","received","받다"],["believe","believed","믿다"],["find","found","찾다, 발견하다",1],["can","could","~할 수 있다",1,["canned","cans","can"]],["play","played","놀다, (역할을) 하다"],["get","got","얻다",1],["give","gave","주다",1],["send","sent","보내다",1],["go","went","가다",1],["do","did","하다",1],["make","made","만들다",1],["study","studied","공부하다"],["stop","stopped","멈추다"],["cry","cried","울다"]];
+// 2026-12-19 불규칙 동사표(arise~lay) + 규칙 동사 추가. 기존 항목 순서는 그대로 둬야 오답노트 id(pa-번호)가 안 바뀜.
+PAST.push(["arise","arose","일어나다",1],["awake","awoke","깨우다",1],["bear","bore","낳다",1],["beat","beat","때리다",1],["begin","began","시작하다",1],["bend","bent","구부리다",1],["bind","bound","묶다",1],["bite","bit","물다",1],["blow","blew","불다",1],["break","broke","깨뜨리다",1],["bring","brought","가져오다",1],["broadcast","broadcast","방송하다",1],["build","built","세우다, 짓다",1],["burn","burnt","태우다",1],["buy","bought","사다",1],["cast","cast","던지다",1],["catch","caught","잡다",1],["choose","chose","고르다",1],["come","came","오다",1],["cost","cost","비용이 들다",1],["creep","crept","기다",1],["cut","cut","자르다",1],["dig","dug","파다",1],["draw","drew","당기다, 그리다",1],["drink","drank","마시다",1],["drive","drove","운전하다",1],["eat","ate","먹다",1],["fall","fell","떨어지다",1],["feed","fed","먹이다",1],["feel","felt","느끼다",1],["fight","fought","싸우다",1],["fly","flew","날다",1],["freeze","froze","얼다",1],["grow","grew","자라다",1],["hang","hung","걸다",1],["hear","heard","듣다, 들리다",1],["hide","hid","감추다, 숨기다",1],["hit","hit","치다",1],["hold","held","(손에) 들다, 지니다",1],["hurt","hurt","다치게 하다",1],["keep","kept","유지하다",1],["know","knew","알다",1],["lay","laid","두다, 놓다",1],
+["visit","visited","방문하다"],["walk","walked","걷다"],["help","helped","돕다"],["clean","cleaned","청소하다"],["cook","cooked","요리하다"],["watch","watched","지켜보다"],["wash","washed","씻다"],["open","opened","열다"],["listen","listened","(귀 기울여) 듣다"],["learn","learned","배우다"],["jump","jumped","뛰다, 점프하다"],["talk","talked","이야기하다"],["finish","finished","끝내다"],["need","needed","필요하다"],["laugh","laughed","(소리 내어) 웃다"],["wait","waited","기다리다"],["climb","climbed","오르다"],["rain","rained","비가 오다"],["kick","kicked","차다"],["close","closed","닫다"],["like","liked","좋아하다"],["love","loved","사랑하다"],["live","lived","살다"],["dance","danced","춤추다"],["smile","smiled","미소 짓다"],["hope","hoped","바라다"],["arrive","arrived","도착하다"],["invite","invited","초대하다"],["change","changed","바꾸다"],["die","died","죽다"],["save","saved","구하다, 저축하다"],["plan","planned","계획하다"],["drop","dropped","떨어뜨리다"],["shop","shopped","쇼핑하다"],["hug","hugged","껴안다"],["worry","worried","걱정하다"],["try","tried","노력하다, 해 보다"],["carry","carried","나르다"],["marry","married","결혼하다"],["enjoy","enjoyed","즐기다"]);
+// 불규칙 과거분사 (규칙 동사는 과거형과 같음). 시험은 과거형만, 카드·정답 화면에서 같이 보여 줌.
+const PP={"be (am, is)":"been","be (are)":"been",think:"thought",become:"become",say:"said",see:"seen",have:"had",tell:"told",take:"taken",write:"written",forget:"forgotten",find:"found",get:"gotten",give:"given",send:"sent",go:"gone",do:"done",make:"made",
+arise:"arisen",awake:"awoke",bear:"born",beat:"beaten",begin:"begun",bend:"bent",bind:"bound",bite:"bitten",blow:"blown",break:"broken",bring:"brought",broadcast:"broadcast",build:"built",burn:"burnt",buy:"bought",cast:"cast",catch:"caught",choose:"chosen",come:"come",cost:"cost",creep:"crept",cut:"cut",dig:"dug",draw:"drawn",drink:"drunk",drive:"driven",eat:"eaten",fall:"fallen",feed:"fed",feel:"felt",fight:"fought",fly:"flown",freeze:"frozen",grow:"grown",hang:"hung",hear:"heard",hide:"hidden",hit:"hit",hold:"held",hurt:"hurt",keep:"kept",know:"known",lay:"laid"};
+const ALT={burn:"burned"}; // 쓰기 문제에서 같이 정답 처리
 const COMP=[["bright","brighter","brightest","밝은"],["weak","weaker","weakest","약한"],["strong","stronger","strongest","강한"],["sick","sicker","sickest","아픈"],["long","longer","longest","긴"],["tall","taller","tallest","키가 큰"],["old","older","oldest","나이 든"],["late","later","latest","늦은"],["nice","nicer","nicest","좋은, 멋진"],["large","larger","largest","큰, 넓은"],["pretty","prettier","prettiest","예쁜"],["happy","happier","happiest","행복한"],["heavy","heavier","heaviest","무거운"],["easy","easier","easiest","쉬운"],["big","bigger","biggest","큰"],["hot","hotter","hottest","더운, 뜨거운"],["famous","more famous","most famous","유명한"],["expensive","more expensive","most expensive","비싼"],["different","more different","most different","다른"],["terrible","more terrible","most terrible","끔찍한"],["beautiful","more beautiful","most beautiful","아름다운"],["interesting","more interesting","most interesting","재미있는"],["good","better","best","좋은",1],["bad","worse","worst","나쁜",1],["many / much","more","most","많은",1,["manyer","more many","most"]],["little","less","least","적은",1,["littler","more little","least"]]];
 
 const DECKS={
   l7:{name:"Lesson 7 단어",sub:"Van Gogh & Kahlo",items:L7.map((r,i)=>({id:"l7-"+i,deck:"l7",en:r[0],ko:r[1]}))},
   l8:{name:"Lesson 8 단어",sub:"Frindle",items:L8.map((r,i)=>({id:"l8-"+i,deck:"l8",en:r[0],ko:r[1]}))},
-  past:{name:"과거형 동사",sub:"think → thought",items:PAST.map((r,i)=>({id:"pa-"+i,deck:"past",base:r[0],form:r[1],ko:r[2],irr:!!r[3],traps:r[4]}))},
+  past:{name:"과거형 동사",sub:"불규칙 동사표 + 규칙 동사",items:PAST.map((r,i)=>({id:"pa-"+i,deck:"past",base:r[0],form:r[1],ko:r[2],irr:!!r[3],traps:r[4],pp:r[3]?PP[r[0]]:r[1],alt:ALT[r[0]]}))},
   comp:{name:"비교급",sub:"bright → brighter",items:COMP.map((r,i)=>({id:"co-"+i,deck:"comp",base:r[0],form:r[1],sup:r[2],ko:r[3],irr:!!r[4],traps:r[5]}))}
 };
 const G=window.GRAMMAR||{};
@@ -189,7 +196,7 @@ function rule(it){
 function traps(it){
   if(it.traps)return it.traps.slice();
   const b=it.base,f=it.form,c=[];
-  if(it.deck==="past"){c.push(b+"ed");if(it.irr)c.push(f+"ed");if(b.endsWith("y"))c.push(b.slice(0,-1)+"ied");c.push(b+"d",b+"s",b+"ing",b)}
+  if(it.deck==="past"){c.push(b+"ed");if(it.pp&&it.pp!==f)c.push(it.pp);if(it.irr)c.push(f+"ed");if(b.endsWith("y"))c.push(b.slice(0,-1)+"ied");c.push(b+"d",b+"s",b+"ing",b)}
   else{c.push(b+"er");if(!f.startsWith("more"))c.push("more "+f);c.push("more "+b,it.sup,b)}
   return [...new Set(c)].filter(x=>x!==f);
 }
@@ -204,7 +211,7 @@ function makeQ(it){
     return{it,type:"type",label:"철자 쓰기",prompt:it.ko,hint:hintOf(it.en),ans:it.en,show:it.ko+" = "+it.en};
   }
   const nm=it.deck==="past"?"과거형":"비교급";
-  const show=it.base+" → "+it.form;
+  const show=it.base+" → "+it.form+(it.deck==="past"&&it.irr&&it.pp?" → "+it.pp:"");
   if(r<.5){const t=traps(it);return{it,type:"mc",label:nm+" 고르기",prompt:it.base,sub:it.ko,opts:shuffle([it.form,t[0],...shuffle(t.slice(1)).slice(0,2)]),ans:it.form,show}}
   return{it,type:"type",label:nm+" 쓰기",prompt:it.base,sub:it.ko,ans:it.form,show};
 }
@@ -246,7 +253,7 @@ function viewHome(){
 function cardFace(it){
   if(isGram(it))return{f:`<span class="kind">${esc(it.kind)}</span>${it.s?`<div class="sen">${senHTML(it.s)}</div>`:""}<div class="qq">${esc(it.q)}</div>`,b:`<div class="sen" style="text-align:center"><b>${esc(it.a)}</b></div><div class="k" style="font-size:15px">${esc(it.ex)}</div>`};
   if(isVocab(it))return{f:`<div class="w">${esc(it.en)}</div>`,b:`<div class="w" style="font-size:clamp(28px,8vw,40px)">${esc(it.ko)}</div><div class="k">${esc(it.en)}</div>`,say:it.en};
-  const sub=it.deck==="comp"?`<div class="k">최상급 ${esc(it.sup)}</div>`:"";
+  const sub=it.deck==="comp"?`<div class="k">최상급 ${esc(it.sup)}</div>`:it.pp&&it.irr?`<div class="k">과거분사 ${esc(it.pp)}</div>`:"";
   return{f:`<div class="w">${esc(it.base)}</div><div class="k">${esc(it.ko)} · ${it.deck==="past"?"과거형은?":"비교급은?"}</div>`,b:`<div class="w">${esc(it.form)}</div>${sub}<div class="k">${esc(rule(it))}</div>`,say:it.deck==="past"?it.base+", "+it.form:it.base+", "+it.form};
 }
 function viewStudy(){
@@ -288,7 +295,7 @@ function viewResult(){
 
 function answer(given){
   const q=S.qs[S.i];if(S.res[S.i])return;
-  const ok=norm(given)===norm(q.ans);
+  const ok=norm(given)===norm(q.ans)||(q.type==="type"&&q.it.alt&&norm(given)===norm(q.it.alt));
   S.res[S.i]={q,given,ok};
   if(ok)delete store.wrong[q.it.id];else store.wrong[q.it.id]=(store.wrong[q.it.id]||0)+1;
   save();buzz(ok?30:[60,40,60]);render();
